@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-11-29T01:49:02Z",
+    "type": "boundary",
+    "name": "charli",
+    "url": "https://www.tiktok.com/@charlidamelio",
+    "in_zone": true,
+    "unit": 100000,
+    "value": 160400000
+  },
+  {
     "timestamp": "2026-11-27T03:26:35Z",
     "type": "boundary",
     "name": "bella",
