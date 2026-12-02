@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-02T16:32:58Z",
+    "type": "boundary",
+    "name": "bella",
+    "url": "https://www.tiktok.com/@bellapoarch",
+    "in_zone": false,
+    "unit": 100000,
+    "value": 91300000
+  },
+  {
+    "timestamp": "2026-12-02T16:32:48Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 8,
+    "lines_removed": 8,
+    "diff": [
+      "-Wrapping Up the Year with Purpose and Holiday Cheer",
+      "-Keep Your Pets Warm This Winter!",
+      "-Palm Beach County Employees Give Back Through Volunteerism",
+      "-PSDACC Pet Spotlight: Sadie",
+      "-A4AFL-PBC Showcase Through the Years",
+      "-Daggerwing Dazzles in December",
+      "-Spend a Wild Day at Green Cay",
+      "-Have a Deer-lightful Time at Riverbend Park",
+      "+Certificate of Appreciation Presented to Debra Wilson in Recognition of Outstanding Courage and Heroism",
+      "+Declaring December 1, 2026, as World AIDS Day",
+      "+Declaring December 1, 2026, as ERM Volunteer Appreciation Day",
+      "+County Commissioners Approve $4.5 Million in Flood Relief for Homeowners",
+      "+Declaring December 4, 2026, as Wildlife Conservation Day",
+      "+Declaring December 19, 2026, as Don W. Chester Day",
+      "+Declaring December 1, 2026, as International Migrants Day",
+      "+Declaring December 1, 2026, as Children's Home Society of Florida Day"
+    ]
+  },
+  {
     "timestamp": "2026-12-01T09:41:52Z",
     "type": "change",
     "name": "roadworks",
