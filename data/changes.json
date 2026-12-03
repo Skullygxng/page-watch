@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-03T20:50:23Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 1,
+    "lines_removed": 1,
+    "diff": [
+      "+Palm Beach County Adopts Safety Micromobility Rules",
+      "-Declaring December 1, 2026, as Children's Home Society of Florida Day"
+    ]
+  },
+  {
     "timestamp": "2026-12-02T16:32:58Z",
     "type": "boundary",
     "name": "bella",
