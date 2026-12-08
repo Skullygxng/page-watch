@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-08T06:57:42Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 2,
+    "lines_removed": 2,
+    "diff": [
+      "+Week of December 7 - December 13",
+      "-Week of October 26 - November 1",
+      "-Certificate of Appreciation Presented to Debra Wilson in Recognition of Outstanding Courage and Heroism",
+      "+Certificate of Appreciation Presented to Deborah Wilson in Recognition of Outstanding Courage and Heroism"
+    ]
+  },
+  {
     "timestamp": "2026-12-05T02:44:53Z",
     "type": "boundary",
     "name": "willsmith",
