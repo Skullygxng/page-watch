@@ -1,5 +1,37 @@
 [
   {
+    "timestamp": "2026-12-12T10:51:47Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 9,
+    "lines_removed": 9,
+    "diff": [
+      "+Week of December 14 - December 20",
+      "-Week of November 2 - November 8",
+      "-Rotary Club Downtown Boca Raton\u2019s 11th Annual Mayors Ball",
+      "-2026 Palm Beach County Advocates for Children Awards",
+      "-Florida Atlantic University \u2013 Battle of the Owls",
+      "-22nd Annual Go Pink Luncheon",
+      "-Jews of the Circle Community Engagement Event",
+      "-Community Visit to \u201cThe Pocket\u201d",
+      "-2026 Boca Chamber Annual Gala",
+      "-YWCA Palm Beach County Living in Harmony Luncheon",
+      "+Mayor Woodward Highlights Flood Recovery Assistance on PBCTV Channel 20",
+      "+The Space Connect West Palm Beach Tour",
+      "+Commissioner Marci Woodward Sworn in for Second Term and Elected Mayor of Palm Beach County",
+      "+City of Boca Raton Holiday Tree Lighting Celebration",
+      "+Boca Helping Hands Annual Thanksgiving Box Brigade Distribution",
+      "+Bipartisan Leadership Comes Together to Support Palm Beach County Flood Recovery",
+      "+Forum Club of the Palm Beaches Luncheon",
+      "+Palm Beach County Fire Rescue Recruit Class 98 Graduation"
+    ]
+  },
+  {
     "timestamp": "2026-12-11T10:45:53Z",
     "type": "boundary",
     "name": "zachking",
