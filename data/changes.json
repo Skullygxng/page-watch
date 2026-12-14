@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-14T09:18:51Z",
+    "type": "boundary",
+    "name": "daviddobrik",
+    "url": "https://www.tiktok.com/@daviddobrik",
+    "in_zone": false,
+    "unit": 100000,
+    "value": 24800000
+  },
+  {
     "timestamp": "2026-12-13T08:58:19Z",
     "type": "boundary",
     "name": "bella",
