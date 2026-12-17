@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-17T01:41:39Z",
+    "type": "boundary",
+    "name": "addison",
+    "url": "https://www.tiktok.com/@addisonre",
+    "in_zone": true,
+    "unit": 100000,
+    "value": 87400000
+  },
+  {
+    "timestamp": "2026-12-17T01:41:15Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 4,
+    "lines_removed": 4,
+    "diff": [
+      "+State of the County at the Kravis Center",
+      "+Exciting changes take Flight at President Donald J. Trump International Airport",
+      "+Spirit of Giving Annual Holiday Drive",
+      "+Forum Club of the Palm Beaches Luncheon",
+      "-Commissioner Marci Woodward Sworn in for Second Term and Elected Mayor of Palm Beach County",
+      "-City of Boca Raton Holiday Tree Lighting Celebration",
+      "-Boca Helping Hands Annual Thanksgiving Box Brigade Distribution",
+      "-Bipartisan Leadership Comes Together to Support Palm Beach County Flood Recovery"
+    ]
+  },
+  {
     "timestamp": "2026-12-16T09:24:22Z",
     "type": "change",
     "name": "roadworks",
