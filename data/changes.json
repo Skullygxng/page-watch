@@ -1,5 +1,39 @@
 [
   {
+    "timestamp": "2026-12-19T23:41:44Z",
+    "type": "boundary",
+    "name": "spencerx",
+    "url": "https://www.tiktok.com/@spencerx",
+    "in_zone": false,
+    "unit": 100000,
+    "value": 53200000
+  },
+  {
+    "timestamp": "2026-12-19T23:41:34Z",
+    "type": "boundary",
+    "name": "khaby",
+    "url": "https://www.tiktok.com/@khaby.lame",
+    "in_zone": true,
+    "unit": 100000,
+    "value": 162900000
+  },
+  {
+    "timestamp": "2026-12-19T23:41:27Z",
+    "type": "change",
+    "name": "roadworks",
+    "url": "https://discover.pbc.gov/pages/roads.aspx",
+    "hash_changed": true,
+    "stamp_changed": false,
+    "stamp_before": "DATE OF ISSUE: May 30",
+    "stamp_after": "DATE OF ISSUE: May 30",
+    "lines_added": 1,
+    "lines_removed": 1,
+    "diff": [
+      "+Week of December 21 - January 10",
+      "-Week of November 9 - November 15"
+    ]
+  },
+  {
     "timestamp": "2026-12-19T00:03:30Z",
     "type": "boundary",
     "name": "charli",
