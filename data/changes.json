@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-25T01:00:24Z",
+    "type": "boundary",
+    "name": "khaby",
+    "url": "https://www.tiktok.com/@khaby.lame",
+    "in_zone": false,
+    "unit": 100000,
+    "value": 162900000
+  },
+  {
     "timestamp": "2026-12-22T02:31:59Z",
     "type": "boundary",
     "name": "addison",
